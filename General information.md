@@ -1,0 +1,1 @@
+Click Digital provides an interface to manage, control and operate with different IoT-Platforms via a single visual dashboard. It eases the struggle of managing hardware connection, security and authentication, the collection, visualization, analyzation and controlling of data or devices by providing a unique visual interface to operate with different IoT-Platforms.
