@@ -1,8 +1,9 @@
 Click Digital provides an interface to manage, control and operate with different IoT-Platforms via a single visual dashboard. It eases the struggle of managing hardware connection, security and authentication, the collection, visualization, analyzation and controlling of data or devices by providing a unique visual interface to operate with different IoT-Platforms.
 
+
 # Architecture 
 Click Digital consist in general out of two components: Frontend and Backend. Both are communicating through a RESTful API and WebSocket- Protocol. Only the frontend sends requests to the backend not reverse.
-
+![ClickDigital Architecture](https://cloud-ext.igd.fraunhofer.de/index.php/f/3622701)
 ## **Frontend**
 The frontend is written in Typescript and separated in three layers. The UI Layer, the logic layer and the interface layer. The UI layer is built with PrimeNg Framework, the logic layer is driven by Angular. All actions taken by the user are received at the UI Layer and processed by the logic layer, in case information are needed or need to be stored in database the interface layer represents the bridge between frontend and backend. HTTP requests will be sent here and responses are forwarded.
 ## **Backend**
