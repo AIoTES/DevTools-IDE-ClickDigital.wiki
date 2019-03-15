@@ -9,7 +9,6 @@ Click Digital depends on different software packages with various license.
 | Jersey Glassfish     | [ECLIPSE PUBLIC LICENSE Versionn 2.0](https://jersey.github.io/license.html#epl) , [GNU General Public License Version 2](https://jersey.github.io/license.html#gpl)| 
 | MongoDb driver     | [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0)     | 
 | org.json     | own [License](https://github.com/stleary/JSON-java/blob/master/LICENSE)     | 
-| javax     | Text     | 
 | log4j     | [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0)     | 
 | jjwt     | [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0)     | 
 | apache jena     | [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0)     | 
