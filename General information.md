@@ -21,7 +21,7 @@ The user manager provides method to manage users in ClickDigital or to authentic
 The core translation manager requests needed data through the respective IoT- Platform interface.
 
 # Core Functionalities 
-A user can have multiple projects. These consists of Dashboards. Each dashboard can have one to multiple sheets. One sheet holds widgets, which can be resized, drag & dropped. There are different types of widgets to control, visualize and append rules on devices and its entities. 
+A user can have multiple projects. These consists of dashboards. Each dashboard can have one to multiple sheets. One sheet holds widgets, which can be resized, drag & dropped. There are different types of widgets to control, visualize and append rules on devices and its entities. 
 ### Control Widgets
 * Manage: Add Device, Delete Device
 * State: This is a widget controlling an entity with more than two possible states, e.g. color of a light bulb.
@@ -33,5 +33,4 @@ A user can have multiple projects. These consists of Dashboards. Each dashboard 
 * Value display: This widgets displays the value of an entity, for example the temperature value of a sensor.
 ### Rule Widgets:
 * Manage Rules: Create Rule, Edit Rule, De/Activate Rule
-* Share Rules: The ability to share Rules with other users.
 * Logging: Display rule activities.
