@@ -30,6 +30,14 @@ A user can have multiple projects. These consist of dashboards. Each dashboard c
 * Bar chart: Bar charts are used to draw historical data
 * Line chart: Line charts can either draw historical or real-time data. It is possible to draw multiple graphs in one widget.
 * Value display: This widget displays the value of an entity, for example the temperature value of a sensor.
-### Rule Widgets:
+* Doughnut chart: By default it shows the number of online and offline devices. It can be configured to show the relation between values.
+* Polar area chart: shows a graph with multiple variables, spinning a net
+### Rule Widgets
 * Manage Rules: Create Rule, Edit Rule, De/Activate Rule
 * Logging: Display rule activities.
+### Anomaly Manger
+* HTM anomaly detection algorithm is used on the real-time input data
+* The output of the HTM algorithm is a score between 0 and 1. 
+**score <= 0.84 : normal value
+**score > 0.84 : at risk to become an anomaly
+**score > 0.89 : anomaly
