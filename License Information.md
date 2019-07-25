@@ -1,4 +1,4 @@
-Click Digital depends on different software packages with various license.
+ClickDigital depends on different software packages with various licenses.
 
 **Backend:**
 
