@@ -38,6 +38,6 @@ A user can have multiple projects. These consist of dashboards. Each dashboard c
 ### Anomaly Manger
 * HTM anomaly detection algorithm is used on the real-time input data
 * The output of the HTM algorithm is a score between 0 and 1. 
-**score <= 0.84 : normal value
-**score > 0.84 : at risk to become an anomaly
-**score > 0.89 : anomaly
+*score <= 0.84 : normal value
+*score > 0.84 : at risk to become an anomaly
+*score > 0.89 : anomaly
