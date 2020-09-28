@@ -13,7 +13,7 @@ ClickDigital depends on different software packages with various licenses. Even 
 | org.json     | own JSON License [License](https://github.com/stleary/JSON-java/blob/master/LICENSE)     | 
 | powermock | Apache 2.0 |
 | jsonwebtoken | Apache 2.0 |
-| javax | CDDL GPL 2.0 |
+| javax | CDDL 1.1, GPL 2.0 |
 | joda-time | Apache 2.0 |
 | trove4j | LGPL 2.0 |
 | reactivex | Apache 2.0 |
